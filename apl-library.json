@@ -1,20 +1,20 @@
 {
-  "name": "gnucleus_freecad_validator",
-  "package": "gnucleus-freecad-validator",
-  "version": "1.0.0",
-  "title": "مكتبة gnucleus_freecad_validator — مكتبة freecad_validator للغة APL للغة APL",
-  "description": "مكتبة freecad_validator للغة APL. كلمات عربية للغة APL تلف حزمة freecad_validator.",
-  "entry": "gnucleus_freecad_validator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gnucleus-freecad-validator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gnucleus_freecad_validator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gnucleus_freecad_validator"
+ "name": "gnucleus_freecad_validator",
+ "package": "gnucleus-freecad-validator",
+ "version": "1.0.0",
+ "title": "مكتبة gnucleus_freecad_validator للغة APL",
+ "description": "مكتبة freecad_validator للغة APL. كلمات عربية للغة APL تلف حزمة freecad_validator.",
+ "entry": "gnucleus_freecad_validator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gnucleus-freecad-validator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gnucleus_freecad_validator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gnucleus_freecad_validator"
 }
