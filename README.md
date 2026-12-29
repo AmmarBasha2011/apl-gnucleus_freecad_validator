@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة gnucleus_freecad_validator للغة APL
 
 مكتبة freecad_validator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `freecad_validator`.
